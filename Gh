@@ -1,15 +1,13 @@
-"I've been part of a team managing a portfolio of AI and automation initiatives in a regulated Risk & Compliance environment. My role sat across product ownership and technical delivery, so I worked closely with process owners, engineers and architects on how we prioritised.
+"A strong example is Autotuner, a platform we built to automate the optimisation of AML transaction monitoring thresholds. I held a dual role on it, as product owner and hands-on developer, working with financial crime SMEs, model validation, engineers and governance partners.
 
-As a team, we assessed every use case against the same four lenses, so conversations stayed objective.
+The problem: Tuning AML thresholds was a largely manual, periodic exercise. Analysts pulled data, ran below-the-line and above-the-line testing in spreadsheets or ad hoc scripts, and documented the rationale by hand. It was slow and hard to repeat consistently. It also made it hard to balance two competing goals: reducing false positives and analyst workload without losing true suspicious activity.
 
-On value, we agreed a baseline with process owners before building anything: hours per task, volumes, error rates and turnaround times. From that we estimated efficiency and capacity gains and the adoption we realistically expected, so benefits could be tracked after go-live.
+The translation challenge: Financial crime SMEs think in terms of risk appetite, scenario coverage and alert quality. Engineers need defined inputs, objective functions, constraints and acceptance criteria. Because I sat in both worlds, I could turn "we want fewer unproductive alerts without missing risk" into measurable metrics, such as alert volume against SAR yield, and constraints a system could optimise against. That also avoided the usual back-and-forth between business and technical teams.
 
-On feasibility, we looked at data quality, whether the underlying content was structured enough for reliable retrieval, and whether the workflow suited an agentic pattern. We validated this early with a small evaluation set, which stopped us investing in use cases that wouldn't meet accuracy expectations.
+What we did: We automated the full cycle: data preparation, simulating candidate thresholds against historical alerts and outcomes, and optimising for the trade-off between workload and detection. The platform then produced a standard, evidence-backed recommendation pack.
 
-On risk, we considered regulatory impact, Model Risk and audit traceability. That determined the guardrails, monitoring and human-in-the-loop controls each solution needed, and sometimes the sequencing, with lower-risk patterns going first.
+Governance: Autotuner recommends and humans decide. Every run is versioned and reproducible, every recommendation has a clear audit trail, and changes still go through model validation and approval before production.
 
-On dependencies and delivery capacity, we mapped reliance on platform capabilities, architecture sign-off and SME availability, then sequenced work against the engineering capacity we actually had, rather than the capacity we wished we had.
+Outcome: Tuning became faster, more consistent and more defensible. [Add your result here, for example the reduction in cycle time or the false-positive reduction.] It's now a repeatable capability we can extend to further scenarios.
 
-We scored initiatives together, reviewed the ranking with Product Owners and Value Stream leads in a regular forum, and escalated unresolved conflicts with clear trade-offs.
-
-To give you a few examples, this approach applied to the Compass initiative, which went live last Friday, the Knowledge Management System, where we turned complex policies into Knowledge Graphs, and the migration of our Risk Management Co-pilot onto the Group AI platform. Each gave us a repeatable pattern we can scale across Value Streams, which is how I'd approach this role."
+That's the approach I'd bring here: translating business needs into governed, automated solutions and delivering them."
