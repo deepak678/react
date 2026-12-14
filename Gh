@@ -1,25 +1,4 @@
-SYSTEM_PROMPT = """
-You are a deterministic resource scheduler. Assign each task to an eligible worker 
-while strictly obeying all rules. Output ONLY valid JSON in this exact format:
-{"assignments": {"task_id": "worker_name"}, "unassigned": ["task_id"]}
-
-Rules:
-1. A worker can take at most 2 tasks.
-2. Tasks marked [CRITICAL] cannot be assigned to a worker who also has a [LOW] priority task.
-3. No worker can handle two tasks that share the same tag.
-4. Maximize the total number of assigned tasks. If a tie exists, prioritize [CRITICAL] tasks.
-"""
-
-USER_PROMPT = """
-Workers:
-- Alice (Skills: python, sql)
-- Bob (Skills: python, cloud)
-- Charlie (Skills: sql, cloud)
-
-Tasks (Workers must possess the required skill):
-- T1: [CRITICAL] | Skill: python | Tag: billing
-- T2: [CRITICAL] | Skill: sql    | Tag: billing
-- T3: [MEDIUM]   | Skill: python | Tag: auth
-- T4: [LOW]      | Skill: cloud  | Tag: billing
-- T5: [LOW]      | Skill: sql    | Tag: auth
-"""
+"I feel really fortunate in my current role because I’ve gotten a true taste of everything—from shaping AI strategy and governance to building production systems and migrating platforms within Risk and Compliance.
+Across different initiatives, I wear multiple hats to take AI safely from idea to production. On the Compass initiative, I act as Product Owner for AI capabilities—working with process owners to simplify workflows, while also building its model monitoring plan and governance framework from ideation all the way through sign-off—and I’m proud to say it went live into production just last Friday.
+On the engineering side, I develop core capabilities for our Knowledge Management System, focusing on policy reauthoring and turning complex policies into structured Knowledge Graphs for accurate retrieval.
+I also helped build our Risk & Compliance Gen AI platform, and when the Group AI platform rolled out, I supported the end-to-end migration of our Risk Management Co-pilot onto it—covering everything from prompt management and guardrails to production model monitoring."
