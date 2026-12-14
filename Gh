@@ -1,11 +1,13 @@
-"Compass is a good example of going from a business problem to something people actually use.
+et me use Compass as the example, because it's what I'm working on right now.
 
-The problem was that we wanted to move from reactive to active risk management. Risk information sat in different sources, and people had to piece it together manually, so connecting the dots took time and depended on individual effort. I'm working on making that goal a reality with Compass, which brings data in from those sources and connects it so risks are spotted earlier. Management has already seen it working, which gives us strong backing for the next phase. I worked with process owners to agree what good looked like, then translated it into something engineers could build, with clear inputs, outputs and acceptance criteria.
+The starting point was a gap we kept running into. We wanted to move from reactive to active risk management, but the information we needed was spread across different sources, and someone had to piece it together by hand. That took time and depended a lot on who was doing it. So the goal for Compass is to bring that data together and connect the dots, so we see risks earlier. We're still working towards that, but management has seen what it can do, and that has given us good backing.
 
-On architecture, we built on our R&C Gen AI platform, which is reusable, with shared components for retrieval, prompt management and guardrails. Each new use case plugs in rather than starting from scratch.
+My job early on was to sit with the process owners, understand what a good outcome looks like for them, and turn it into something the engineers could build: what goes in, what comes out, and how we'll know it's right.
 
-On oversight and controls, the AI recommends and people decide. Every output is traceable to its source. We also set up model monitoring before go-live, tracking quality, drift and user feedback, so we get early warning if something changes in production.
+For the build, we used our R&C Gen AI platform, so we weren't starting from scratch. Retrieval, prompts and guardrails were already there.
 
-On data quality and testing, bringing multiple sources together makes quality critical. We structured the content first, for example turning policies into Knowledge Graphs, and every use case gets a golden evaluation set built with SMEs to measure accuracy and faithfulness.
+On oversight, the AI suggests and people decide, and every output traces back to its source. We also set up model monitoring before go-live, so we'd know early if quality or behaviour changed.
 
-On adoption, when a tool sits inside the existing workflow, it is easy to use and people feel comfortable relying on it. Good testing and monitoring give them confidence in the answers.
+Data quality mattered a lot, since we're combining sources. We structured the content first, and tested against a set of answers agreed with SMEs.
+
+For adoption, the tool has to sit inside the workflow. If it does, people use it, and testing and monitoring give them confidence in it."
