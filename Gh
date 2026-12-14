@@ -1,13 +1,11 @@
-A strong example is Autotuner, a platform we built to automate the optimisation of AML transaction monitoring thresholds. I held a dual role as product owner and hands-on developer, working with financial crime SMEs, model validation, engineers and governance partners.
+"Compass is a good example of going from a business problem to something people actually use.
 
-The problem: Threshold tuning was manual and periodic. Analysts pulled data, ran testing in spreadsheets or ad hoc scripts, and documented the rationale by hand. It was slow, hard to repeat, and hard to balance two goals: reducing false positives without missing true suspicious activity.
+The problem was that we wanted to move from reactive to active risk management. Risk information sat in different sources, and people had to piece it together manually, so connecting the dots took time and depended on individual effort. I'm working on making that goal a reality with Compass, which brings data in from those sources and connects it so risks are spotted earlier. Management has already seen it working, which gives us strong backing for the next phase. I worked with process owners to agree what good looked like, then translated it into something engineers could build, with clear inputs, outputs and acceptance criteria.
 
-The translation challenge: SMEs think in risk appetite and alert quality. Engineers need inputs, objectives, constraints and acceptance criteria. Sitting in both worlds, I turned "fewer unproductive alerts without missing risk" into measurable metrics, such as alert volume against SAR yield, that the system could optimise against.
+On architecture, we built on our R&C Gen AI platform, which is reusable, with shared components for retrieval, prompt management and guardrails. Each new use case plugs in rather than starting from scratch.
 
-What we did: We automated the full cycle: data preparation, simulating candidate thresholds against historical alerts and outcomes, and producing an evidence-backed recommendation pack.
+On oversight and controls, the AI recommends and people decide. Every output is traceable to its source. We also set up model monitoring before go-live, tracking quality, drift and user feedback, so we get early warning if something changes in production.
 
-Governance: The platform recommends and humans decide. Every run is versioned and reproducible, with an audit trail, and changes still go through model validation and approval.
+On data quality and testing, bringing multiple sources together makes quality critical. We structured the content first, for example turning policies into Knowledge Graphs, and every use case gets a golden evaluation set built with SMEs to measure accuracy and faithfulness.
 
-Outcome: Tuning became faster, more consistent and more defensible. [Add your result, e.g. cycle time reduced by X%.] It is now a repeatable capability we can extend to further scenarios.
-
-This is the approach I'd bring here: translating business needs into governed, automated solutions and delivering them."
+On adoption, when a tool sits inside the existing workflow, it is easy to use and people feel comfortable relying on it. Good testing and monitoring give them confidence in the answers.
