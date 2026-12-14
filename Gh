@@ -1,13 +1,13 @@
-"A strong example is Autotuner, a platform we built to automate the optimisation of AML transaction monitoring thresholds. I held a dual role on it, as product owner and hands-on developer, working with financial crime SMEs, model validation, engineers and governance partners.
+A strong example is Autotuner, a platform we built to automate the optimisation of AML transaction monitoring thresholds. I held a dual role as product owner and hands-on developer, working with financial crime SMEs, model validation, engineers and governance partners.
 
-The problem: Tuning AML thresholds was a largely manual, periodic exercise. Analysts pulled data, ran below-the-line and above-the-line testing in spreadsheets or ad hoc scripts, and documented the rationale by hand. It was slow and hard to repeat consistently. It also made it hard to balance two competing goals: reducing false positives and analyst workload without losing true suspicious activity.
+The problem: Threshold tuning was manual and periodic. Analysts pulled data, ran testing in spreadsheets or ad hoc scripts, and documented the rationale by hand. It was slow, hard to repeat, and hard to balance two goals: reducing false positives without missing true suspicious activity.
 
-The translation challenge: Financial crime SMEs think in terms of risk appetite, scenario coverage and alert quality. Engineers need defined inputs, objective functions, constraints and acceptance criteria. Because I sat in both worlds, I could turn "we want fewer unproductive alerts without missing risk" into measurable metrics, such as alert volume against SAR yield, and constraints a system could optimise against. That also avoided the usual back-and-forth between business and technical teams.
+The translation challenge: SMEs think in risk appetite and alert quality. Engineers need inputs, objectives, constraints and acceptance criteria. Sitting in both worlds, I turned "fewer unproductive alerts without missing risk" into measurable metrics, such as alert volume against SAR yield, that the system could optimise against.
 
-What we did: We automated the full cycle: data preparation, simulating candidate thresholds against historical alerts and outcomes, and optimising for the trade-off between workload and detection. The platform then produced a standard, evidence-backed recommendation pack.
+What we did: We automated the full cycle: data preparation, simulating candidate thresholds against historical alerts and outcomes, and producing an evidence-backed recommendation pack.
 
-Governance: Autotuner recommends and humans decide. Every run is versioned and reproducible, every recommendation has a clear audit trail, and changes still go through model validation and approval before production.
+Governance: The platform recommends and humans decide. Every run is versioned and reproducible, with an audit trail, and changes still go through model validation and approval.
 
-Outcome: Tuning became faster, more consistent and more defensible. [Add your result here, for example the reduction in cycle time or the false-positive reduction.] It's now a repeatable capability we can extend to further scenarios.
+Outcome: Tuning became faster, more consistent and more defensible. [Add your result, e.g. cycle time reduced by X%.] It is now a repeatable capability we can extend to further scenarios.
 
-That's the approach I'd bring here: translating business needs into governed, automated solutions and delivering them."
+This is the approach I'd bring here: translating business needs into governed, automated solutions and delivering them."
