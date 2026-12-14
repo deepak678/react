@@ -1,15 +1,15 @@
-"I've been part of a team managing a portfolio of AI and automation initiatives across Risk & Compliance. It includes the Compass initiative, the Knowledge Management System built on Knowledge Graphs, and the migration of our Risk Management Co-pilot onto the Group AI platform. My role sat across product ownership and technical delivery, so I worked closely with process owners, engineers and architects on how we prioritised.
+"I've been part of a team managing a portfolio of AI and automation initiatives in a regulated Risk & Compliance environment. My role sat across product ownership and technical delivery, so I worked closely with process owners, engineers and architects on how we prioritised.
 
 As a team, we assessed every use case against the same four lenses, so conversations stayed objective.
 
 On value, we agreed a baseline with process owners before building anything: hours per task, volumes, error rates and turnaround times. From that we estimated efficiency and capacity gains and the adoption we realistically expected, so benefits could be tracked after go-live.
 
-On feasibility, we looked at data quality, whether policy content was structured enough for reliable retrieval, and whether the workflow suited an agentic pattern. We validated this early with a small evaluation set, which stopped us investing in use cases that wouldn't meet accuracy expectations.
+On feasibility, we looked at data quality, whether the underlying content was structured enough for reliable retrieval, and whether the workflow suited an agentic pattern. We validated this early with a small evaluation set, which stopped us investing in use cases that wouldn't meet accuracy expectations.
 
 On risk, we considered regulatory impact, Model Risk and audit traceability. That determined the guardrails, monitoring and human-in-the-loop controls each solution needed, and sometimes the sequencing, with lower-risk patterns going first.
 
-On dependencies and delivery capacity, we mapped reliance on Group platform capabilities, architecture sign-off and SME availability, then sequenced work against the engineering capacity we actually had, rather than the capacity we wished we had.
+On dependencies and delivery capacity, we mapped reliance on platform capabilities, architecture sign-off and SME availability, then sequenced work against the engineering capacity we actually had, rather than the capacity we wished we had.
 
 We scored initiatives together, reviewed the ranking with Product Owners and Value Stream leads in a regular forum, and escalated unresolved conflicts with clear trade-offs.
 
-This approach helped us focus on high-value patterns, take Compass live last Friday, and create a repeatable blueprint for scaling across Value Streams. It also reflects how I'd approach this role: running a transparent prioritisation process with stakeholders while keeping the delivery team grounded in what is achievable."
+To give you a few examples, this approach applied to the Compass initiative, which went live last Friday, the Knowledge Management System, where we turned complex policies into Knowledge Graphs, and the migration of our Risk Management Co-pilot onto the Group AI platform. Each gave us a repeatable pattern we can scale across Value Streams, which is how I'd approach this role."
