@@ -1,4 +1,37 @@
-"I have over three years of hands-on experience building and shipping AI and LLM solutions into production, backed by more than seven years in data and software engineering.
-On the engineering side, I’ve designed end-to-end RAG, hybrid search, and GraphRAG pipelines using vector databases and Neo4j to retrieve complex regulatory and policy data accurately. I also build bounded agentic workflows with tool calling, structured outputs, and strict guardrails so models stay predictable and safe in regulated environments.
-Beyond model integration, I focus heavily on production readiness and LLMOps—building automated evaluation frameworks for accuracy, faithfulness, and regression testing, alongside prompt management, cost and latency optimization, and model monitoring.
-Having delivered these capabilities across both internal platforms and Group-level migrations in Risk and Compliance, I bring the full lifecycle experience needed to turn LLM prototypes into governed, audit-ready production services
+Question 1: Tell me about your current role
+
+"I work at the intersection of AI portfolio delivery, technical architecture and Risk & Compliance governance, so I see both strategy and execution.
+
+On the Compass initiative, I'm Product Owner for AI capabilities. I work with process owners to re-engineer workflows, prioritise high-value use cases, and build the model monitoring and governance framework from ideation through to production sign-off, which went live just last Friday.
+
+In parallel, I drive our Knowledge Management System, turning complex policies into structured Knowledge Graphs for accurate retrieval.
+
+At platform level, I helped build our R&C Gen AI platform and led the end-to-end migration of our Risk Management Co-pilot onto the Group AI platform, aligning Value Stream needs with Group architecture, prompt management and benefit tracking.
+
+Day to day, I balance competing priorities across stakeholders, track adoption and efficiency outcomes, and act as the bridge between business SMEs and engineering. That is the same blend of portfolio thinking and hands-on delivery this role needs."
+
+Question 2: Describe a challenge and how you handled it
+
+"The biggest challenge was migrating our Risk Management Co-pilot onto the Group AI platform while juggling competing Value Stream timelines and strict governance requirements. It supports regulated risk workflows, so any drop in accuracy, audit traceability or delivery momentum was unacceptable.
+
+I acted as the bridge between business SMEs, engineering and platform architecture, and took three steps.
+
+First, I prioritised scope with stakeholders, focusing on high-value workflow patterns rather than lifting and shifting legacy complexity.
+
+Second, I built a golden evaluation baseline to measure accuracy and faithfulness objectively, and aligned prompt management and guardrails to Group standards.
+
+Third, I put real-time production monitoring and adoption metrics in place before cutover.
+
+The result was a governed migration delivered on schedule, with no loss of quality, and a repeatable blueprint now reusable across Value Streams. It also showed me how to resolve competing priorities through clear criteria and evidence rather than escalation alone."
+
+(If you have numbers, such as accuracy retained, hours saved or users onboarded, add one in the result. It makes this answer much stronger.)
+
+Question 3: What experience do you hold in AI and LLM models?
+
+"I have over three years of hands-on experience taking AI and LLM solutions into production, built on more than seven years in data and software engineering in regulated financial services.
+
+Technically, I focus on governed agentic workflows: MCP, structured tool calling, and hybrid search with GraphRAG. These turn manual, policy-heavy Risk & Compliance processes into auditable, automated workflows. I apply strict schemas, deterministic guardrails and human-in-the-loop controls so solutions meet Model Risk and audit expectations.
+
+I also know the Group AI platform end to end, along with LLMOps, automated evaluation and model monitoring.
+
+Because I've worked both as a Product Owner shaping roadmaps, governance and benefit metrics, and as a hands-on builder migrating solutions onto Group platforms, I can lead a central AI migration team credibly, translating SME processes into agentic workflows and partnering with Value Stream Leads and Architecture."
